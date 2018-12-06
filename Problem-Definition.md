@@ -11,5 +11,10 @@
 ## Glass Box Diagram:
 ![](https://user-images.githubusercontent.com/42513935/49572019-d6c1c580-f960-11e8-86db-668a94803ea5.PNG)
 ## Morphological Chart for Functions and means:
+![](https://user-images.githubusercontent.com/42513935/49572126-1f797e80-f961-11e8-9364-553e61add82a.PNG)
+## Conceptual Designs:
+### Concept 1:
+
+
 
 
