@@ -3,9 +3,9 @@
 “Design a robot which draws designs on cylinder which should be rugged, portable, run on electricity, have multi coloured sketches, draw attractive designs. Cost of the robot should not exceed Rs.4000/-, the weight of the robot should not exceed 5 kg. The dimensions of the cylinder should be . The robot should be able to draw on the whole cylinder; the cylinder should move round about, the cylinder should move up and down.
 
 2. Abstract:
-THESKETCHER
-Robot sar eusedext ensi vel yi never yf i el d.Onesuchappl i cat i oni sdesi gni ng.The endef f ect orcanbedesi gnedt oper f or manydesi r edt ask.Useofendef f ect or shas r educedhumani nt er vent i oni ni ndust r i esandhasal soi ncr easedt hepr oduct i on r at e.Ent er t ai nmenti sani nt er est i ngappl i cat i onf orhumanoi dr obot s.Theyexpl or e t her el at i onshi pbet weenman’ scr eat i vi t yandaut omat i oni nt hef i el dofvi sualar t . Endef f ect or sar eusedt odesi gnonvar i ousobj ect s.
-Thet wof unct i onsoft hesket cherar er ot at i onofcyl i nderandt he movementofpent odr awont her ot at i ngcyl i nder .Themovementofpeni nangul ar di r ect i oni sachi evedbyusi ngser vomot orandt hemovementofpenal ongxaxi si s achi evedbyusi ngst eppermot orwhi chusesgearbel t .Rot at i onofcyl i nderi s achi evedbyusi ngst eppermot or .Thei nt entofdr awi ngapat t er nonr ot at i ng cyl i nderi sat t ai ned
+THE SKETCHER
+Robots are used extensively in every field.One such application is designing.The end effector can be designed to perform any desired task.Use of end effectors has reduced human intervention in industries and has also increased the production r ate .Entertainment is an interesting application for humanoid robots.They explore the relationship between man’s creativity and automation in the field of visual art . End effectors are used to design on various objects.
+The two functions of the sketcher are rotation of cylinder and the movement of pen to draw on the rotating cylinder .The movement of pen in angular direction is achieved by using servo motor and the movement of pen along x axis is achieved by using stepper motor which uses gear belt .Rotation of cylinder is achieved by using stepper motor .The intent of drawing a pattern on rotating cylinder is attained
 3. Pertinent Information:
 Referred Images:
    
