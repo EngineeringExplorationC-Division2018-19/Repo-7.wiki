@@ -15,11 +15,32 @@
 ## Conceptual Designs:
 ### Concept 1:
 ![](https://user-images.githubusercontent.com/42513935/49572301-80a15200-f961-11e8-922b-f16c46d1bebf.jpg)
+#### Spring loaded design drawing machine.
+#### Starts to draw designs when the switch is turned on.
+#### Draws specified designs.
+#### Drawing designs take place with moving of arm from left to right and even from top to bottom.
+
 ### concept 2:
 ![](https://user-images.githubusercontent.com/42513935/49572449-d413a000-f961-11e8-8b93-12463d5be28e.png)
+#### Drawing designs using gear mechanism.                         
+#### Starts to draw designs as soon as switch is turned on.
+#### Draws designs using DC motor.
+#### Can only move till some distance.
+#### The size of the designs may or may not be same when the design is assigned to it.
+
 ### Concept 3:
 ![](https://user-images.githubusercontent.com/42513935/49572509-fb6a6d00-f961-11e8-9ab3-e078f1443800.png)
+#### Draws designs using programming.
+#### Draws specified design in an appropriate manner.
+#### Rotates all around and moves in any way to draw the specified design.
+#### It is the most used machine in nowadays.
+#### It is a machine which draws designs in any needed size, dimensions etc.
+
 ### conceptg 4:
+![](https://user-images.githubusercontent.com/42513935/49572646-3c628180-f962-11e8-881e-9b83936e8e3b.png)
+#### method is not a suitable method as the wear and tear of the belt takes place.
+#### The belt is attached to a rotating arm of the stepper motor which rotates and gives the output design.
+#### Instead of a plane surface a cylinder is placed.
 
 
 
