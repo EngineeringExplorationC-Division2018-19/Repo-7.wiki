@@ -16,6 +16,8 @@
 ### Concept 1:
 ![](https://user-images.githubusercontent.com/42513935/49572301-80a15200-f961-11e8-922b-f16c46d1bebf.jpg)
 ### concept 2:
+![](https://user-images.githubusercontent.com/42513935/49572449-d413a000-f961-11e8-8b93-12463d5be28e.png)
+### Concept 3:
 
 
 
