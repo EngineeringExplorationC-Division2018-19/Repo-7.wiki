@@ -9,5 +9,7 @@
 ## Black Box Diagram:
 ![](https://user-images.githubusercontent.com/42513935/49571909-8a768580-f960-11e8-9c2a-fb6d39c6dfcc.PNG)
 ## Glass Box Diagram:
+![](https://user-images.githubusercontent.com/42513935/49572019-d6c1c580-f960-11e8-86db-668a94803ea5.PNG)
+## Morphological Chart for Functions and means:
 
 
