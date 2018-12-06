@@ -6,5 +6,8 @@
 ![](https://user-images.githubusercontent.com/42513935/49571674-f5738c80-f95f-11e8-9a07-df6f6d7df3eb.PNG)
 ## List the inputs, outputs of the system and represent black box model:
 ![](https://user-images.githubusercontent.com/42513935/49571785-379cce00-f960-11e8-8306-8f9b433acbc1.PNG)
+## Black Box Diagram:
+![](https://user-images.githubusercontent.com/42513935/49571909-8a768580-f960-11e8-9c2a-fb6d39c6dfcc.PNG)
+## Glass Box Diagram:
 
 
