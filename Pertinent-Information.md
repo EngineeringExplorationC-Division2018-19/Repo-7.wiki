@@ -57,8 +57,7 @@ https://www.packworld.com/article/digital-printing-cylindrical-objects
 
 Links:
 1 - https://goo.gl/images/87ZQdm
-2
-https://images.google.com/imgres?imgurl=http%3A%2F%2Fwww.tascione.com%2FSherline_Pictures%2Fmillfig2.gif&imgrefurl=http%3A%2F%2Fblog.mmi-direct.com%2Fused-cnc-milling-machine&docid=Yb9cdIlIBAWxhM&tbnid=mRWQup_YArKVxM%3A&vet=1&w=300&h=392&hl=en-US&source=sh%2Fx%2Fim
+2 https://images.google.com/imgres?imgurl=http%3A%2F%2Fwww.tascione.com%2FSherline_Pictures%2Fmillfig2.gif&imgrefurl=http%3A%2F%2Fblog.mmi-direct.com%2Fused-cnc-milling-machine&docid=Yb9cdIlIBAWxhM&tbnid=mRWQup_YArKVxM%3A&vet=1&w=300&h=392&hl=en-US&source=sh%2Fx%2Fim
 
 3-https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html
 4 - http://www.ipfonline.com/news/detailnews/robotics-fundamentals-principles-of-working-  components/Technical%20Articles/7500/8446
