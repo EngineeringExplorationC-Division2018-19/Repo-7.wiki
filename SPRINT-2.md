@@ -9,7 +9,7 @@ Sub-systems:
 Tasks:
   1- Identify major sub-systems
            1)  Actuation of the movement of the arm of the sketcher
-           2)  Control of the arm of the sketch using Stepper motor using L298N            module
+           2)  Control of the arm of the sketch using Stepper motor using L298N module
    2- Identify interaction parts        
            1) This subsystem is also controlled by Arduino Nano 
            2) By programming the required design the process is completed
