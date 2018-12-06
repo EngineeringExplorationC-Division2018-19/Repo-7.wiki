@@ -27,4 +27,5 @@ The device which varies the voltage/current of the motor is called as the contro
 The Brush DC Motor consists of six different components: the axle, armature/rotor, commutator, stator, magnets, and brushes. The Brush DC Motor offers stable and continuous current, using rings to power a magnetic drive that operates the motor's armature.
 
 Brushless DC electric motor (BLDC motors, BL motors) also known as electronically commutated motors (ECMs, EC motors), or synchronous DC motors, are synchronous motors powered by DC electricity via an inverter or switching power supply which produces an AC electric current to drive each phase of the motor via a closed ...
+![](https://user-images.githubusercontent.com/42513935/49570568-04a50b00-f95d-11e8-8a08-ec9f995edc97.png)
 
