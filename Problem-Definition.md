@@ -3,4 +3,7 @@
 ## Use Case Diagram:
 ![](https://user-images.githubusercontent.com/42513935/49571577-b7766880-f95f-11e8-9b09-cddd8183336a.PNG)
 ## : Functional Structure:
+![](https://user-images.githubusercontent.com/42513935/49571674-f5738c80-f95f-11e8-9a07-df6f6d7df3eb.PNG)
+## List the inputs, outputs of the system and represent black box model:
+
 
