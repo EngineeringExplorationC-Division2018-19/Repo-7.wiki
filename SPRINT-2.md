@@ -26,4 +26,6 @@ OUTPUTS:
        1) This sub-system consists of stepper motor which is responsible of the rotation of the whole part of the sketch. The stepper motor rotates clockwise and anti-clockwise which controls the arm of the sketch and draws required design.
 3-D Model
 ![](https://user-images.githubusercontent.com/42513935/49577155-cfa0b480-f96c-11e8-8483-8cc81b1d7a4a.png)
+
+3-D MODEL FOR SPRINT 1 AND SPRINT 2
 ![image](https://user-images.githubusercontent.com/42513935/49577755-1b079280-f96e-11e8-9039-f71fee17a4ae.png)
