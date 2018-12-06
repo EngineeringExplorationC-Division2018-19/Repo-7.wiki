@@ -31,4 +31,6 @@ ii)    The subsystems consist of connections given to the bread board using jump
 ![](https://user-images.githubusercontent.com/42513935/49576508-60769080-f96b-11e8-9ec5-d935de7d79c0.png)
 4-  Required electronic circuit diagram:
 ![](https://user-images.githubusercontent.com/42513935/49576362-0249ad80-f96b-11e8-809a-dd402aff710a.png)
-# 3-D MOdel
+# 3-D Model
+![](https://user-images.githubusercontent.com/42513935/49576729-ded33280-f96b-11e8-87a5-7b823db35ddd.png)
+
